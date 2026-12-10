@@ -1,0 +1,9 @@
+supplier_id,supplier_name,payment_days,contact_email,min_order_amount
+S01,Alimentos Aurora del Bajío,30,pedidos@alimentosauroradel.example.com,2500.0
+S02,Granos y Más de Occidente,30,pedidos@granosymásdeoccide.example.com,1500.0
+S03,Química Limpia del Centro,15,pedidos@químicalimpiadelce.example.com,1500.0
+S04,Higiene Total y Asociados,30,pedidos@higienetotalyasoci.example.com,1500.0
+S05,Bebidas Cumbre,15,pedidos@bebidascumbre.example.com,800.0
+S06,Papelera Los Reyes,30,pedidos@papeleralosreyes.example.com,800.0
+S07,Ferretera Montaña,30,pedidos@ferreteramontaña.example.com,1500.0
+S08,Mayorista Surtido Nacional,45,pedidos@mayoristasurtidona.example.com,800.0

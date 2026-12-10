@@ -1,0 +1,27 @@
+contract_id,kind,counterparty,owner,start_date,expiry_date,monthly_cost
+K001,Arrendamiento,Locales Centro Histórico,Ana Torres Navarro,2024-10-21,2026-10-21,4800.0
+K002,Seguro,Protección Total,María Romero Navarro,2025-11-10,2026-11-10,9500.0
+K003,Permiso,Protección Civil municipal,Lucía Castro García,2026-05-19,2026-11-15,1200.0
+K004,Licencia de software,Suite contable,Pedro Ramírez Guzmán,2025-11-17,2026-11-17,9500.0
+K005,Certificación,Certificación de calidad,Andrés Jiménez Vargas,2025-11-22,2026-11-22,0.0
+K006,Servicio,Fumigación,Iván Morales Aguilar,2025-11-24,2026-11-24,4800.0
+K007,Arrendamiento,Locales Centro Histórico,Sofía Martínez Hernández,2025-11-30,2026-11-30,2500.0
+K008,Seguro,Seguros del Pacífico,Laura Reyes Morales,2026-06-06,2026-12-03,2500.0
+K009,Permiso,Licencia de funcionamiento,Paola Sánchez Hernández,2025-12-15,2026-12-15,0.0
+K010,Licencia de software,Antivirus corporativo,Luis Jiménez Guzmán,2025-12-18,2026-12-18,0.0
+K011,Certificación,Capacitación obligatoria,Luis Salazar Guzmán,2024-12-30,2026-12-30,2500.0
+K012,Servicio,Fumigación,Carmen González Jiménez,2026-01-14,2027-01-14,1200.0
+K013,Arrendamiento,Inmobiliaria Plaza Norte,Carlos Díaz Pérez,2026-07-19,2027-01-15,18000.0
+K014,Seguro,Protección Total,María Guzmán Cruz,2026-08-02,2027-01-29,4800.0
+K015,Permiso,Protección Civil municipal,Miguel Pérez Ríos,2025-02-13,2027-02-13,4800.0
+K016,Licencia de software,Suite contable,Andrés Vargas Vargas,2025-03-15,2027-03-15,9500.0
+K017,Certificación,Capacitación obligatoria,Paola Ortiz González,2026-10-16,2027-04-14,0.0
+K018,Servicio,Mantenimiento de montacargas,Hugo Ríos Salazar,2025-05-14,2027-05-14,1200.0
+K019,Arrendamiento,Locales Centro Histórico,Rosa Cruz Gómez,2026-12-15,2027-06-13,1200.0
+K020,Seguro,Aseguradora Horizonte,Ana García Romero,2026-07-13,2027-07-13,450.0
+K021,Permiso,Licencia de funcionamiento,María Cruz Martínez,2025-08-12,2027-08-12,2500.0
+K022,Licencia de software,Suite contable,Paola Rivera Ramírez,2025-09-11,2027-09-11,9500.0
+K023,Certificación,Capacitación obligatoria,Laura Salazar Sánchez,2026-10-11,2027-10-11,9500.0
+K024,Servicio,Mantenimiento de montacargas,Carlos Jiménez Martínez,2025-11-15,2027-11-15,4800.0
+K025,Arrendamiento,Bodegas del Bajío,Laura Guzmán Aguilar,2027-06-23,2027-12-20,450.0
+K026,Seguro,Protección Total,Daniela Gómez Ruiz,2027-07-23,2028-01-19,450.0

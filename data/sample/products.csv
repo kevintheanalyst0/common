@@ -1,0 +1,61 @@
+product_id,product_name,category,unit_cost,unit_price
+P001,Arroz 1 kg,Abarrotes,31.73,38.77
+P002,Frijol 1 kg,Abarrotes,67.52,85.81
+P003,Aceite 1 L,Abarrotes,17.38,20.96
+P004,Azúcar 2 kg,Abarrotes,61.15,82.12
+P005,Harina 1 kg,Abarrotes,58.81,80.98
+P006,Sal 1 kg,Abarrotes,43.1,62.18
+P007,Pasta 200 g,Abarrotes,33.95,45.12
+P008,Atún en lata,Abarrotes,60.11,80.97
+P009,Café soluble 200 g,Abarrotes,61.98,82.8
+P010,Galletas surtidas,Abarrotes,52.87,63.04
+P011,Lentejas 500 g,Abarrotes,25.22,31.73
+P012,Avena 400 g,Abarrotes,16.63,20.67
+P013,Detergente 1 kg,Limpieza,18.59,23.33
+P014,Cloro 1 L,Limpieza,64.03,81.86
+P015,Suavizante 850 ml,Limpieza,41.47,51.28
+P016,Jabón de barra,Limpieza,32.69,46.84
+P017,Limpiador multiusos,Limpieza,65.08,87.5
+P018,Desengrasante,Limpieza,24.55,33.8
+P019,Papel higiénico 12 pzas,Limpieza,23.89,30.64
+P020,Servilletas 200 pzas,Limpieza,94.11,127.31
+P021,Bolsas de basura,Limpieza,57.34,78.26
+P022,Esponjas 3 pzas,Limpieza,81.64,113.44
+P023,Trapeador,Limpieza,29.47,35.03
+P024,Escoba,Limpieza,36.81,46.1
+P025,Refresco cola 2 L,Bebidas,14.75,21.16
+P026,Agua 1.5 L,Bebidas,36.04,45.59
+P027,Jugo de naranja 1 L,Bebidas,28.97,37.28
+P028,Té helado 600 ml,Bebidas,37.27,48.6
+P029,Energizante 473 ml,Bebidas,16.48,20.54
+P030,Agua mineral 600 ml,Bebidas,25.96,32.47
+P031,Leche entera 1 L,Bebidas,26.71,37.99
+P032,Leche deslactosada 1 L,Bebidas,20.78,25.75
+P033,Bebida isotónica 600 ml,Bebidas,39.92,52.6
+P034,Café listo 250 ml,Bebidas,10.91,13.01
+P035,Yogurt bebible 1 L,Bebidas,11.51,15.53
+P036,Jugo de manzana 1 L,Bebidas,33.35,43.15
+P037,Cuaderno profesional,Papelería,13.24,16.99
+P038,Lápiz HB caja,Papelería,119.56,158.16
+P039,Bolígrafo azul caja,Papelería,116.7,164.83
+P040,Marcatextos 4 pzas,Papelería,7.31,10.05
+P041,Folder carta paquete,Papelería,83.71,110.91
+P042,Hojas blancas 500,Papelería,36.42,49.28
+P043,Pegamento 120 g,Papelería,18.72,24.29
+P044,Tijeras escolares,Papelería,57.72,82.97
+P045,Calculadora básica,Papelería,105.85,132.43
+P046,Cinta adhesiva,Papelería,63.07,77.46
+P047,Engrapadora,Papelería,110.04,155.71
+P048,Sobres paquete,Papelería,40.02,54.13
+P049,Martillo,Ferretería,164.2,200.53
+P050,Desarmador set,Ferretería,201.82,267.54
+P051,Pinzas universales,Ferretería,205.76,272.26
+P052,Cinta métrica 5 m,Ferretería,15.14,19.19
+P053,Clavos 1 kg,Ferretería,19.77,28.29
+P054,Tornillos caja,Ferretería,230.29,323.45
+P055,Foco LED 9 W,Ferretería,90.34,108.01
+P056,Extensión eléctrica 5 m,Ferretería,230.11,330.36
+P057,Candado 40 mm,Ferretería,35.99,47.19
+P058,Brocha 3 in,Ferretería,31.96,44.28
+P059,Pintura blanca 4 L,Ferretería,202.63,246.13
+P060,Guantes de trabajo,Ferretería,131.44,174.61
